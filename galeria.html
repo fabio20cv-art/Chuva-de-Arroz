@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Galeria - Sua Cerimônia</title>
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link
+         href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400&display=swap"
+         rel="stylesheet"
+      />
+      <link rel="stylesheet" href="style.css" />
+   </head>
+   <body>
+      <header>
+         <div class="container">
+            <a href="index.html" class="logo">Cerimonial Chuva de Arroz</a>
+            <nav class="nav-principal">
+               <ul>
+                  <li><a href="index.html">Início</a></li>
+                  <li><a href="servicos.html">Serviços</a></li>
+                  <li><a href="galeria.html" class="active">Galeria</a></li>
+                  <li><a href="sobre.html">Sobre Nós</a></li>
+                  <li>
+                     <a href="contato.html" class="btn-contato">Contato</a>
+                  </li>
+               </ul>
+            </nav>
+            <button
+               class="menu-hamburguer"
+               aria-label="Abrir menu de navegação"
+               aria-expanded="false"
+            >
+               <span class="bar"></span>
+               <span class="bar"></span>
+               <span class="bar"></span>
+            </button>
+         </div>
+      </header>
+
+      <main class="container section-padding">
+         <h1 class="page-title animated-section">Galeria de Momentos</h1>
+         <p class="lead-text animated-section">
+            Inspire-se com alguns dos eventos que marcaram nossa trajetória.
+         </p>
+
+         <div
+            class="galeria-grid animated-section"
+            id="galeria-grid"
+            data-total="23"
+            aria-live="polite"
+         >
+            <!-- Thumbnails serão gerados dinamicamente pelo script.js -->
+         </div>
+      </main>
+
+      <div
+         id="lightbox-modal"
+         class="lightbox"
+         aria-hidden="true"
+         role="dialog"
+         aria-label="Visualização de imagem"
+      >
+         <button class="lightbox-close" aria-label="Fechar">&times;</button>
+         <div class="lightbox-inner">
+            <button class="lightbox-prev" aria-label="Imagem anterior">
+               &#10094;
+            </button>
+            <div class="lightbox-media">
+               <img class="lightbox-content" id="lightbox-image" alt="" />
+               <div
+                  class="lightbox-caption"
+                  id="lightbox-caption"
+                  aria-live="polite"
+               ></div>
+            </div>
+            <button class="lightbox-next" aria-label="Próxima imagem">
+               &#10095;
+            </button>
+         </div>
+         <div
+            class="lightbox-counter"
+            id="lightbox-counter"
+            aria-hidden="true"
+         ></div>
+      </div>
+
+      <footer>
+         <div class="container">
+            <p>
+               &copy; 2025 Cerimonial Chuva de Arroz. Todos os direitos
+               reservados.
+            </p>
+         </div>
+      </footer>
+
+      <script src="script.js"></script>
+   </body>
+</html>

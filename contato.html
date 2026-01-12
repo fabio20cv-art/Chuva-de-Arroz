@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Contato - Sua Cerimônia</title>
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link
+         href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400&display=swap"
+         rel="stylesheet"
+      />
+      <link rel="stylesheet" href="style.css" />
+   </head>
+   <body>
+      <header>
+         <div class="container">
+            <a href="index.html" class="logo">Cerimonial Chuva de Arroz</a>
+            <nav class="nav-principal">
+               <ul>
+                  <li><a href="index.html">Início</a></li>
+                  <li><a href="servicos.html">Serviços</a></li>
+                  <li><a href="galeria.html">Galeria</a></li>
+                  <li><a href="sobre.html">Sobre Nós</a></li>
+                  <li>
+                     <a href="contato.html" class="active btn-contato"
+                        >Contato</a
+                     >
+                  </li>
+               </ul>
+            </nav>
+            <button
+               class="menu-hamburguer"
+               aria-label="Abrir menu de navegação"
+               aria-expanded="false"
+            >
+               <span class="bar"></span>
+               <span class="bar"></span>
+               <span class="bar"></span>
+            </button>
+         </div>
+      </header>
+
+      <main class="container section-padding">
+         <h1 class="page-title animated-section">Vamos Conversar?</h1>
+         <p class="lead-text animated-section">
+            Adoraríamos fazer parte do seu sonho. Preencha o formulário abaixo e
+            solicite um orçamento sem compromisso.
+         </p>
+
+         <div class="contact-wrapper animated-section">
+            <form
+               id="contactForm"
+               class="contact-form"
+               action="https://formspree.io/f/xananyok"
+               method="POST"
+            >
+               <fieldset>
+                  <legend>Informações do Evento</legend>
+                  <div class="form-group">
+                     <label for="nome">Seu Nome Completo:</label>
+                     <input type="text" id="nome" name="nome" required />
+                     <span class="error-message" id="nome-error"></span>
+                  </div>
+                  <div class="form-group">
+                     <label for="email">Seu Melhor E-mail:</label>
+                     <input type="email" id="email" name="email" required />
+                     <span class="error-message" id="email-error"></span>
+                  </div>
+                  <div class="form-group">
+                     <label for="telefone">Telefone / WhatsApp:</label>
+                     <input type="tel" id="telefone" name="telefone" required />
+                     <span class="error-message" id="telefone-error"></span>
+                  </div>
+                  <div class="form-group">
+                     <label for="tipo_evento">Tipo de Evento:</label>
+                     <select id="tipo_evento" name="tipo_evento" required>
+                        <option value="">Selecione...</option>
+                        <option value="casamento">Casamento</option>
+                        <option value="debutante">Debutante (15 Anos)</option>
+                        <option value="corporativo">Corporativo</option>
+                        <option value="aniversario">Aniversário / Bodas</option>
+                        <option value="outro">Outro</option>
+                     </select>
+                     <span class="error-message" id="tipo_evento-error"></span>
+                  </div>
+                  <div class="form-group">
+                     <label for="data_evento">Data Estimada do Evento:</label>
+                     <input type="date" id="data_evento" name="data_evento" />
+                  </div>
+                  <div class="form-group">
+                     <label for="mensagem"
+                        >Conte-nos mais sobre seu sonho:</label
+                     >
+                     <textarea
+                        id="mensagem"
+                        name="mensagem"
+                        rows="5"
+                     ></textarea>
+                  </div>
+               </fieldset>
+               <button type="submit" class="btn btn-primario">
+                  Enviar Solicitação
+               </button>
+            </form>
+
+            <div
+               id="form-success-message"
+               class="form-success"
+               style="display: none"
+            >
+               <h3>Obrigado!</h3>
+               <p>Sua solicitação por e-mail foi enviada com sucesso.</p>
+               <p>
+                  Para agilizar seu atendimento, clique no botão abaixo para nos
+                  enviar uma mensagem direta no WhatsApp!
+               </p>
+               <a
+                  href="#"
+                  id="whatsapp-link"
+                  target="_blank"
+                  class="btn btn-primario"
+                  >Confirmar por WhatsApp</a
+               >
+            </div>
+
+            <div class="contact-info">
+               <h3>Nossos Contatos</h3>
+               <p>Prefere falar diretamente?</p>
+               <ul>
+                  <li><strong>Email:</strong> carine.21.oliveira@gmail.com</li>
+                  <li><strong>Telefone:</strong> (11) 94217-9513</li>
+                  <li>
+                     <strong>Endereço:</strong> Rua Belo Horizonte, 189 -
+                     Cabreúva-SP
+                  </li>
+               </ul>
+            </div>
+         </div>
+      </main>
+
+      <footer>
+         <div class="container">
+            <p>
+               &copy; 2025 Cerimonial Chuva de Arroz. Todos os direitos
+               reservados.
+            </p>
+         </div>
+      </footer>
+
+      <script src="script.js"></script>
+   </body>
+</html>
